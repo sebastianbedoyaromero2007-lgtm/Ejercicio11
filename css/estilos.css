@@ -1,0 +1,26 @@
+body{
+font-family: Arial;
+background:#f2f4f7;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.contenedor{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:320px;
+}
+
+h2{
+color:#1e3a8a;
+}
+
+input{
+display:block;
+margin:8px auto;
+padding:6px;
+}
